@@ -384,7 +384,7 @@
     var loading = document.getElementById("loading");
     if (loading) loading.style.display = "flex";
 
-    fetch("data/feeds.json")
+    fetch("data/feeds.json", { cache: "no-store" })
       .then(function (res) {
         if (!res.ok) throw new Error("Failed to fetch feeds");
         return res.json();
