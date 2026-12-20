@@ -14,6 +14,8 @@ import html
 from datetime import datetime, timedelta, timezone
 from xml.etree.ElementTree import Element, SubElement, ElementTree, tostring
 from email.utils import parsedate_to_datetime, format_datetime
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlsplit
 
 
 # ─── Feed Configuration ───────────────────────────────────────────────────────
@@ -99,10 +101,7 @@ BLOGGERS = {
 HTML_BLOGS = {
     "squadblog": {
         "name": "Squad Blog",
-        "author": "Brady Gaster",
-        "index_url": "https://bradygaster.github.io/squad/blog/",
-        "base_url": "https://bradygaster.github.io",
-        "link_pattern": r'href="(/squad/blog/\d{3}[^"]+)"',
+        "index_url": "https://github.github.com/squad/blog/",
     },
 }
 
@@ -320,6 +319,102 @@ def fetch_aks_blog():
     return articles
 
 
+class SquadPostParser(HTMLParser):
+    """Read published metadata from the Squad blog's post cards."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.posts = []
+        self.card = None
+        self.heading = False
+        self.title = False
+        self.summary = False
+        self.li_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "li":
+            if self.card is not None:
+                self.li_depth += 1
+            elif "post-card" in attrs.get("class", "").split():
+                self.card = {"author": attrs.get("data-author", ""), "date": attrs.get("data-date", ""), "title": "", "summary": "", "href": ""}
+                self.li_depth = 1
+        elif self.card is not None:
+            if tag == "h3":
+                self.heading = True
+            elif tag == "a" and self.heading:
+                self.card["href"] = attrs.get("href", "")
+                self.title = True
+            elif tag == "p" and "clamp-3" in attrs.get("class", "").split():
+                self.summary = True
+            elif tag == "time":
+                self.card["date"] = attrs.get("datetime", self.card["date"])
+
+    def handle_data(self, data):
+        if self.card is not None:
+            if self.title:
+                self.card["title"] += data
+            if self.summary:
+                self.card["summary"] += data
+
+    def handle_endtag(self, tag):
+        if self.card is None:
+            return
+        if tag == "a":
+            self.title = False
+        elif tag == "h3":
+            self.heading = False
+        elif tag == "p":
+            self.summary = False
+        elif tag == "li":
+            self.li_depth -= 1
+            if self.li_depth == 0:
+                self.posts.append(self.card)
+                self.card = None
+
+
+def parse_squad_posts(page_html, slug, config):
+    parser = SquadPostParser()
+    parser.feed(page_html)
+    if not parser.posts:
+        raise ValueError("No Squad post cards found")
+
+    articles = []
+    seen = set()
+    base = urlsplit(config["index_url"])
+    for post in parser.posts:
+        url = urljoin(config["index_url"], post["href"])
+        parts = urlsplit(url)
+        title = " ".join(post["title"].split())
+        try:
+            published = datetime.fromisoformat(post["date"].replace("Z", "+00:00"))
+            if published.tzinfo is None:
+                raise ValueError("missing timezone")
+        except ValueError:
+            print(f"  HTML Blog: {config['name']} - Invalid date for {url}")
+            continue
+        if (parts.scheme != base.scheme or parts.netloc != base.netloc
+                or not re.fullmatch(r"/squad/blog/[^/]+/?", parts.path)
+                or parts.query or parts.fragment or not title):
+            print(f"  HTML Blog: {config['name']} - Invalid post card: {url}")
+            continue
+        if url in seen:
+            continue
+        seen.add(url)
+        articles.append({
+            "title": title,
+            "link": url,
+            "published": published.astimezone(timezone.utc).isoformat(),
+            "summary": " ".join(post["summary"].split())[:300],
+            "blog": config["name"],
+            "blogid": slug,
+            "author": post["author"] or "Microsoft",
+        })
+    if not articles:
+        raise ValueError("No valid Squad posts found")
+    return articles
+
+
 def fetch_html_blogs():
     """Fetch articles from blogs that don't have RSS feeds (HTML scraping)."""
     import urllib.request
@@ -327,72 +422,12 @@ def fetch_html_blogs():
     articles = []
     for slug, config in HTML_BLOGS.items():
         try:
-            req = urllib.request.Request(
-                config["index_url"],
-                headers={"User-Agent": USER_AGENT},
-            )
+            req = urllib.request.Request(config["index_url"], headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=15) as resp:
                 page_html = resp.read().decode("utf-8", errors="replace")
-
-            # Extract post links
-            links = re.findall(config["link_pattern"], page_html)
-            # Deduplicate while preserving order
-            seen = set()
-            unique_links = []
-            for link in links:
-                if link not in seen:
-                    seen.add(link)
-                    unique_links.append(link)
-
-            # Take the most recent posts (highest number = newest)
-            unique_links = unique_links[:15]
-
-            for i, path in enumerate(unique_links):
-                full_url = config["base_url"] + path
-                # Extract title from the path slug
-                # e.g. /squad/blog/028-new-docs-site/ -> "New Docs Site"
-                slug_part = path.rstrip("/").split("/")[-1]
-                # Remove leading number prefix like "028-"
-                title_slug = re.sub(r"^\d+-", "", slug_part)
-                title = title_slug.replace("-", " ").title()
-
-                # Try to fetch the actual page title
-                try:
-                    req2 = urllib.request.Request(
-                        full_url,
-                        headers={"User-Agent": USER_AGENT},
-                    )
-                    with urllib.request.urlopen(req2, timeout=10) as resp2:
-                        post_html = resp2.read().decode("utf-8", errors="replace")
-                    title_match = re.search(r"<title>([^<]+)", post_html)
-                    if title_match:
-                        # Strip " — Squad Docs" suffix and clean HTML entities
-                        title = html.unescape(re.sub(r"\s*[—\-|]\s*Squad Docs$", "", title_match.group(1)).strip())
-                    # Try to get description from meta
-                    desc_match = re.search(
-                        r'<meta\s+(?:name="description"\s+content="|property="og:description"\s+content=")([^"]*)',
-                        post_html,
-                    )
-                    summary = desc_match.group(1) if desc_match else ""
-                except Exception:
-                    summary = ""
-
-                # Use position-based pseudo-date (newest first, spaced 2 days apart)
-                from datetime import datetime, timedelta, timezone as tz
-                pseudo_date = datetime.now(tz.utc) - timedelta(days=i * 2)
-
-                articles.append({
-                    "title": title,
-                    "link": full_url,
-                    "published": pseudo_date.isoformat(),
-                    "summary": clean_html(summary),
-                    "blog": config["name"],
-                    "blogid": slug,
-                    "author": config["author"],
-                })
-                time.sleep(0.3)
-
-            print(f"  ✓ HTML Blog: {config['name']} ({len(unique_links)} articles)")
+            posts = parse_squad_posts(page_html, slug, config)
+            articles.extend(posts)
+            print(f"  ✓ HTML Blog: {config['name']} ({len(posts)} articles)")
         except Exception as e:
             print(f"  ✗ HTML Blog: {config['name']} - Error: {e}")
     return articles
