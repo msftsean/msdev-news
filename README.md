@@ -5,7 +5,7 @@ A daily-updated aggregator that pulls from **30+ official Microsoft and GitHub s
 ## What it does
 
 - Aggregates official Microsoft and GitHub feeds daily
-- Deduplicates content and filters to the last 30 days
+- Deduplicates content and filters to the last 60 days
 - Presents articles in a polished, searchable interface
 - Generates its own RSS feed so you can subscribe
 - Optional AI-generated summaries via OpenAI

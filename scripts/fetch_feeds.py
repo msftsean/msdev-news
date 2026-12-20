@@ -109,6 +109,7 @@ CATEGORIES = {
 
 # ─── User-Agent for requests ──────────────────────────────────────────────────
 USER_AGENT = "MSDevNewsFeed/1.0 (+https://github.com/msdev-news-feed)"
+RECENCY_DAYS = 60
 
 OFFICIAL_HOSTS = {
     "devblogs.microsoft.com", "www.microsoft.com", "azure.microsoft.com",
@@ -227,6 +228,27 @@ def get_entry_author(entry):
         if names:
             return ", ".join(names)
     return "Microsoft"
+
+
+def select_recent_articles(articles, now):
+    cutoff = now - timedelta(days=RECENCY_DAYS)
+    seen_links = set()
+    selected = []
+    for article in articles:
+        link = article.get("link", "")
+        if not link or link in seen_links:
+            continue
+        try:
+            published = datetime.fromisoformat(article.get("published", ""))
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError):
+            print(f"  Excluded article {link}: invalid publication date")
+            continue
+        if published >= cutoff:
+            seen_links.add(link)
+            selected.append(article)
+    return selected
 
 
 # ─── Feed Fetchers ────────────────────────────────────────────────────────────
@@ -618,23 +640,13 @@ def main():
     # Sort by date (newest first)
     all_articles.sort(key=lambda x: x.get("published", ""), reverse=True)
 
-    # Deduplicate by link and filter to last 30 days
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
-    seen_links = set()
-    unique_articles = []
-
-    for article in all_articles:
-        link = article.get("link", "")
-        if link and link not in seen_links:
-            pub = article.get("published", "")
-            if pub >= cutoff:
-                seen_links.add(link)
-                unique_articles.append(article)
+    # Deduplicate by link and filter by publication date
+    unique_articles = select_recent_articles(all_articles, datetime.now(timezone.utc))
 
     filtered = len(all_articles) - len(unique_articles)
     if filtered:
-        print(f"Filtered out {filtered} duplicate/older-than-30-days articles")
-    print(f"Unique articles (last 30 days): {len(unique_articles)}")
+        print(f"Filtered out {filtered} duplicate, undated or older-than-{RECENCY_DAYS}-days articles")
+    print(f"Unique articles (last {RECENCY_DAYS} days): {len(unique_articles)}")
 
     with ThreadPoolExecutor(max_workers=12) as executor:
         verified = executor.map(verify_article, unique_articles)
