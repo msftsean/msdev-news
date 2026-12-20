@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-20T18:57:45.515536+00:00",
-  "totalarticles": 198,
+  "lastupdated": "2026-12-20T19:01:03.880275+00:00",
+  "totalarticles": 208,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -64,6 +64,24 @@
       "blog": "Microsoft Azure Blog",
       "blogid": "azureblog",
       "author": "Arun Ulag"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Mark Russinovich"
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Dana Baril"
     },
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -136,6 +154,15 @@
       "blog": "GitHub Changelog",
       "blogid": "ghchangelog",
       "author": "Microsoft"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "published": "2026-12-17T21:07:16+00:00",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "FORGE Lab"
     },
     {
       "title": "Rerun checks and manage reviews from pull request Overview",
@@ -300,6 +327,15 @@
       "author": "Rafia_Aqil"
     },
     {
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "published": "2026-12-15T19:15:00+00:00",
+      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadershi",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Ran Rosin"
+    },
+    {
       "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
       "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
       "published": "2026-12-15T18:05:00+00:00",
@@ -435,6 +471,15 @@
       "author": "Stephen Lines"
     },
     {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "published": "2026-12-14T18:45:07+00:00",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Microsoft Security Research"
+    },
+    {
       "title": "Gophers, meet Aspire: the Go AppHost",
       "link": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
       "published": "2026-12-14T18:00:00+00:00",
@@ -489,6 +534,15 @@
       "author": "Mark Brown"
     },
     {
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "published": "2026-12-12T03:20:24+00:00",
+      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Ron Pessner"
+    },
+    {
       "title": "Announcing Public Preview of VM adaptive placement",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
       "published": "2026-12-11T22:17:04+00:00",
@@ -496,6 +550,15 @@
       "blog": "Azure Compute",
       "blogid": "azurecompute",
       "author": "LavanyaK"
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "published": "2026-12-11T21:40:18+00:00",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Micr",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Jeremiah Jasmin"
     },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
@@ -514,6 +577,15 @@
       "blog": "Windows Blog",
       "blogid": "windowsblog",
       "author": "cstewart"
+    },
+    {
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "published": "2026-12-11T17:00:00+00:00",
+      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to ma",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Microsoft Threat Intelligence"
     },
     {
       "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
@@ -559,6 +631,15 @@
       "blog": "GitHub Blog",
       "blogid": "github",
       "author": "Alexis Wales"
+    },
+    {
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "published": "2026-12-10T20:37:18+00:00",
+      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blo",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Microsoft Security Team"
     },
     {
       "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
@@ -775,6 +856,15 @@
       "blog": "GitHub Blog",
       "blogid": "github",
       "author": "Xavier René-Corail"
+    },
+    {
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "published": "2026-12-08T19:31:32+00:00",
+      "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Sagar Patil"
     },
     {
       "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
@@ -1840,10 +1930,13 @@
       "github",
       "ghchangelog"
     ],
+    "Security": [
+      "microsoftsecurity",
+      "microsoft-security-and-compliance"
+    ],
     "Platform & Identity": [
       "microsoft365dev",
-      "identity",
-      "microsoft-security-and-compliance"
+      "identity"
     ],
     "Operations & Management": [
       "azuregovernanceandmanagementblog",
