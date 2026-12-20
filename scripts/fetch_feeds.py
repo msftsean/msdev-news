@@ -85,6 +85,7 @@ OTHER_BLOGS = {
     "azureblog":        ("Microsoft Azure Blog",     "https://azure.microsoft.com/en-us/blog/feed/"),
     "msblog":           ("Microsoft Official Blog",  "https://blogs.microsoft.com/feed/"),
     "windowsblog":      ("Windows Blog",             "https://blogs.windows.com/feed/"),
+    "microsoftsecurity": ("Microsoft Security Blog", "https://www.microsoft.com/en-us/security/blog/feed/"),
 }
 
 # AKS Blog
@@ -132,8 +133,11 @@ CATEGORIES = {
     "GitHub": [
         "github", "ghchangelog",
     ],
+    "Security": [
+        "microsoftsecurity", "microsoft-security-and-compliance",
+    ],
     "Platform & Identity": [
-        "microsoft365dev", "identity", "microsoft-security-and-compliance",
+        "microsoft365dev", "identity",
     ],
     "Operations & Management": [
         "azuregovernanceandmanagementblog", "azureobservabilityblog", "finopsblog",

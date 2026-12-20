@@ -19,7 +19,8 @@ A daily-updated aggregator that pulls from **55+ official Microsoft developer bl
 | Developer Tools | Visual Studio, VS Code, Azure DevOps, Azure SDK, Command Line, ISE |
 | Languages & Frameworks | .NET, TypeScript, C++, Python, Java, PowerShell, .NET Aspire |
 | GitHub | GitHub Blog, GitHub Changelog |
-| Platform & Identity | Microsoft 365 Dev, Identity Blog, Security & Compliance |
+| Security | Microsoft Security Blog, Security & Compliance |
+| Platform & Identity | Microsoft 365 Dev, Identity Blog |
 | Operations | Governance & Management, Observability, FinOps |
 | Community | Linux & Open Source, Official Microsoft Blog, Windows Blog |
 
