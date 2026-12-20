@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-20T19:06:39.028785+00:00",
-  "totalarticles": 111,
+  "lastupdated": "2026-12-20T19:25:25.279994+00:00",
+  "totalarticles": 181,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -1000,6 +1000,636 @@
       "blog": "Azure SQL Blog",
       "blogid": "azuresql",
       "author": "Dhruv Malik"
+    },
+    {
+      "title": "Copilot Code Reviews for Azure Repos is generally available",
+      "link": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
+      "published": "2026-11-20T18:41:47+00:00",
+      "summary": "Copilot Code Review for Azure Repos is now generally available. Use GitHub Copilot to review pull requests, identify issues, and suggest code changes. The post Copilot Code Reviews for Azure Repos is generally available appeared first on Azure DevOps Blog.",
+      "blog": "Azure DevOps Blog",
+      "blogid": "devops",
+      "author": "Dan Hellem"
+    },
+    {
+      "title": "AI is Changing the Cross-Platform Decision Matrix",
+      "link": "https://devblogs.microsoft.com/dotnet/ai-cross-platform-decision-matrix/",
+      "published": "2026-11-20T18:00:00+00:00",
+      "summary": "AI agents rebuilt a .NET MAUI app with platform UI in days. See what that cost to build, what it costs to maintain, and what changed at runtime, so you can weigh the same choice for your app. The post AI is Changing the Cross-Platform Decision Matrix appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogid": "dotnet",
+      "author": "David Ortinau"
+    },
+    {
+      "title": "Serve open models in production with Foundry Managed Compute",
+      "link": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
+      "published": "2026-11-20T15:00:44+00:00",
+      "summary": "Managed Compute serves open models on dedicated GPUs in Microsoft Foundry, with Global and US or EU Data Zone deployments. The post Serve open models in production with Foundry Managed Compute appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogid": "foundry",
+      "author": "Manoj Bableshwar"
+    },
+    {
+      "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
+      "link": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
+      "published": "2026-11-19T21:30:48+00:00",
+      "summary": "Developers are constantly speaking to me about how AI tool mastery has become an essential part of their everyday work. But learning how to use these tools effectively takes more than experimenting with a few prompts, and it often requires opportunities to learn that go beyond documentation and tuto",
+      "blog": "Visual Studio Blog",
+      "blogid": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Azure DevOps integration with the GitHub Copilot app (public preview)",
+      "link": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
+      "published": "2026-11-19T17:39:09+00:00",
+      "summary": "We’re excited to announce the public preview of Azure DevOps integration in the Copilot app. You can now start agent sessions that work directly with your Azure DevOps repositories to create branches, make code changes, commit changes, and open pull requests. This brings GitHub Copilot’s coding agen",
+      "blog": "Azure DevOps Blog",
+      "blogid": "devops",
+      "author": "Dan Hellem"
+    },
+    {
+      "title": "Visual Studio Code 1.147",
+      "link": "https://code.visualstudio.com/updates/v1_147",
+      "published": "2026-11-18T17:00:00+00:00",
+      "summary": "Learn what's new in Visual Studio Code 1.147 Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Java OpenJDK November 2026 Critical Patch Update",
+      "link": "https://devblogs.microsoft.com/java/java-openjdk-november-2026-critical-patch-update/",
+      "published": "2026-11-18T16:58:21+00:00",
+      "summary": "Hello Java customers! We are happy to announce the latest November 2026 critical patch update release for the Microsoft Build of OpenJDK. Check our release notes page for details on fixes and enhancements or download and install the binaries today. The source code of our builds are now available on ",
+      "blog": "Java at Microsoft",
+      "blogid": "java",
+      "author": "Joe Braley"
+    },
+    {
+      "title": "Aspire 17 is ready for primetime",
+      "link": "https://devblogs.microsoft.com/aspire/whats-new-aspire-17/",
+      "published": "2026-11-18T07:15:00+00:00",
+      "summary": "Aspire 17 gives you more levers to build real enterprise apps and your own platform on top of Aspire, with shared team defaults, larger-app workflows, and stable Kubernetes deployment packages. The post Aspire 17 is ready for primetime appeared first on Aspire Blog.",
+      "blog": ".NET Aspire Blog",
+      "blogid": "aspire",
+      "author": "Maddy Montaquila"
+    },
+    {
+      "title": "New Create and Apply wizards in SSMS (Preview)",
+      "link": "https://devblogs.microsoft.com/azure-sql/new-create-and-apply-wizards-in-ssms-preview/",
+      "published": "2026-11-18T01:02:47+00:00",
+      "summary": "Need to save a database schema, move schema and data to another environment, or deploy a DACPAC to an existing database but find the existing options confusing? SQL Server Management Studio (SSMS) has new preview wizards that streamlines those tasks: Create bacpac/dacpac and Apply bacpac/dacpac. The",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Matt Hyon"
+    },
+    {
+      "title": "The Copilot harness: Building on a shared foundation",
+      "link": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
+      "published": "2026-11-18T00:00:00+00:00",
+      "summary": "Learn why VS Code is moving from the Local harness to the Copilot harness, guided by data and user feedback. Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Brigit Murtaugh"
+    },
+    {
+      "title": "DRANET on AKS: From manual orchestration to platform integration for your distributed RDMA workloads",
+      "link": "https://blog.aks.azure.com/2026/11/18/managed-support-for-dranet",
+      "published": "2026-11-18T00:00:00+00:00",
+      "summary": "Explore managed support for DRANET capabilities on AKS, topology-aware RDMA allocation through Kubernetes DRA, and NCCL benchmarks of GPU/NIC alignment.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Build locally with Azure SQL Database container, now in public preview",
+      "link": "https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/",
+      "published": "2026-11-17T23:23:52+00:00",
+      "summary": "Azure SQL Database container: build locally, test continuously, ship to Azure. Today at Microsoft Ignite, we’re announcing the public preview of Azure SQL Database container—bringing the Azure SQL Database engine into your local development workflow. Build and test applications without provisioning ",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Vandana Mahtani"
+    },
+    {
+      "title": "MSSQL Extension for VS Code: Local Azure SQL Database Provisioning, Query Performance Dashboard, and more",
+      "link": "https://devblogs.microsoft.com/azure-sql/vscode-mssql-november2026/",
+      "published": "2026-11-17T22:03:17+00:00",
+      "summary": "A local database is a useful starting point, but deploying it and understanding how queries behave should fit into the same development workflow. The MSSQL extension for VS Code v1.48 brings three new public previews: Azure SQL Database local container provisioning, a local-to-cloud deployment wizar",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Yo-Lei Chen"
+    },
+    {
+      "title": "Introducing staged publishing on NuGet.org",
+      "link": "https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/",
+      "published": "2026-11-17T21:00:00+00:00",
+      "summary": "Stage and validate packages privately on NuGet.org, then approve their release when you are ready. The post Introducing staged publishing on NuGet.org appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogid": "dotnet",
+      "author": "Jon Douglas, James Parsons"
+    },
+    {
+      "title": "Fuzzy string matching is now generally available across Microsoft SQL",
+      "link": "https://devblogs.microsoft.com/azure-sql/fuzzy-string-matching-is-now-generally-available-across-microsoft-sql/",
+      "published": "2026-11-17T20:54:16+00:00",
+      "summary": "Four native T-SQL functions that tell you how close two strings are, not just whether they’re equal. MICROSFT isn’t MICROSOFT. MARHTA isn’t MARTHA. INV-1O08 isn’t INV-1008. To an equality check, each pair is simply different. To your business, each is a near miss worth catching. Today, fuzzy string ",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Abhiman Tiwari"
+    },
+    {
+      "title": "Azure DevOps and GitHub: Start Your Agentic Journey Where You Are",
+      "link": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
+      "published": "2026-11-17T20:17:28+00:00",
+      "summary": "Software development is changing fast as developers shift from writing code to directing agents. Today, we’re bringing more of that agentic experience to Azure DevOps teams who keep their code in Azure Repos: the GitHub Copilot app now works with Azure Repos, Copilot Code Review for Azure DevOps is ",
+      "blog": "Azure DevOps Blog",
+      "blogid": "devops",
+      "author": "Rajesh Ramamurthy"
+    },
+    {
+      "title": "PowerShell 7 is coming to Windows",
+      "link": "https://devblogs.microsoft.com/powershell/powershell-7-coming-to-windows/",
+      "published": "2026-11-17T20:07:20+00:00",
+      "summary": "PowerShell 7 is coming to Windows, beginning with the next release of Windows. The post PowerShell 7 is coming to Windows appeared first on PowerShell Team.",
+      "blog": "PowerShell Blog",
+      "blogid": "powershell",
+      "author": "Jason Helmick"
+    },
+    {
+      "title": "Accelerate development and AI agent integration with Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/",
+      "published": "2026-11-17T18:45:56+00:00",
+      "summary": "Building applications with Azure Cosmos DB involves more than writing queries. Developers need to make data-modeling decisions, understand how their workloads behave, and connect application data to emerging AI experiences. They also need the flexibility to work in their preferred environment, wheth",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Sajeetharan Sinnathurai"
+    },
+    {
+      "title": "Announcing the General Availability of the Azure Cosmos DB SDK for Rust!",
+      "link": "https://devblogs.microsoft.com/cosmosdb/announcing-the-general-availability-of-the-azure-cosmos-db-sdk-for-rust/",
+      "published": "2026-11-17T18:45:35+00:00",
+      "summary": "The Azure Cosmos DB SDK for Rust is now generally available. It is a native client for Azure Cosmos DB for NoSQL, built for production workloads, and it builds on the public preview we shipped earlier this year. The theme of this release is simple: the SDK comes with the right defaults for productio",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Theo van Kraay"
+    },
+    {
+      "title": "Generally available: Control shared workloads with throughput buckets in Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/generally-available-control-shared-workloads-with-throughput-buckets-in-azure-cosmos-db/",
+      "published": "2026-11-17T18:45:20+00:00",
+      "summary": "Today, we’re excited to announce the general availability of throughput buckets in Azure Cosmos DB for NoSQL. You can now set workload-level throughput limits within a shared container, so background work has a clear boundary without requiring a separate copy of your data. The challenge: competing w",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Richa Gaur"
+    },
+    {
+      "title": "Improve search relevance with semantic reranking and BM25 score projection in Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/improve-search-relevance-with-semantic-reranking-and-bm25-score-projection-in-azure-cosmos-db/",
+      "published": "2026-11-17T18:45:12+00:00",
+      "summary": "At Ignite 2026 on November 17, we are announcing two generally available capabilities in Azure Cosmos DB to help you build better search experiences: Semantic reranker in Azure Cosmos DB Score projection for full-text ranking These capabilities let you improve result quality and make ranking behavio",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Madeline Egan"
+    },
+    {
+      "title": "Simplify AI retrieval with embedding generation using Microsoft-Embedding-1",
+      "link": "https://devblogs.microsoft.com/cosmosdb/microsoft-embedding-one/",
+      "published": "2026-11-17T18:45:11+00:00",
+      "summary": "Most enterprise knowledge doesn’t live in clean text. It lives in charts, tables, scanned pages, and diagrams, where text-only search often misses it: Financial reports: An analyst asks, “Which region’s revenue fell in Q3?” The answer is a bar in a chart on page 14, and no sentence on the page says ",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Khelan Modi"
+    },
+    {
+      "title": "Ignite 2026: Building the frontier ecosystem",
+      "link": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "published": "2026-11-17T18:36:03+00:00",
+      "summary": "Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at Ignite in San Francisco this morning. Here is an edited version of his remarks. This week is about two things: First is how we capitalize on new capabilities that are growing exponentially. And second is how do we build the ",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Microsoft Corporate Blogs"
+    },
+    {
+      "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+      "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Mike Hulme"
+    },
+    {
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’r",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Jeremy Winter"
+    },
+    {
+      "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+      "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself. The post Microsoft Ignite",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Arun Ulag"
+    },
+    {
+      "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
+      "link": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+      "published": "2026-11-17T18:33:17+00:00",
+      "summary": "At Microsoft Ignite 2026, we’re introducing new Azure Cosmos DB capabilities that help developers accelerate application development, build intelligent AI-powered experiences, and run production workloads with greater confidence. From AI-assisted development and agent tooling to improved search rele",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Kirill Gavrylyuk"
+    },
+    {
+      "title": "C++ Optimizations in MSVC Build Tools 14.52",
+      "link": "https://devblogs.microsoft.com/cppblog/c-optimizations-in-msvc-build-tools-14-52/",
+      "published": "2026-11-17T18:23:46+00:00",
+      "summary": "C++ Optimizations in MSVC Build Tools 14.52 The Microsoft C++ team implemented new optimizations in MSVC Build Tools 14.52. Let’s walk through examples of some of these optimizations. We will focus on reassociation, loop optimizations, SIMD code generation, inlining, and patterns. Where noted, we’ll",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "Troy Johnson"
+    },
+    {
+      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+      "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+      "published": "2026-11-17T18:20:00+00:00",
+      "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Rani Borkar"
+    },
+    {
+      "title": "SqlPackage Deployment History and Fast Comparison Preview",
+      "link": "https://devblogs.microsoft.com/azure-sql/sqlpackage-deployment-history-and-fast-comparison-preview/",
+      "published": "2026-11-17T03:11:04+00:00",
+      "summary": "Database deployments should be repeatable. A SQL database project describes the desired schema, its build produces a .dacpac, and SqlPackage compares that model with a target database to work out the changes to apply. But what happens when a pipeline publishes the same database model again? Even whe",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Matt Hyon"
+    },
+    {
+      "title": "Strengthening AKS security with platform-initiated upgrades",
+      "link": "https://blog.aks.azure.com/2026/11/17/platform-initiated-upgrades",
+      "published": "2026-11-17T00:00:00+00:00",
+      "summary": "AKS platform-initiated upgrades begin June 1, 2027. Find unsupported clusters and pick an upgrade plan that fits your workloads with Fleet Manager and LTS.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "What’s new across Microsoft SQL at Microsoft Ignite 2026",
+      "link": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/",
+      "published": "2026-11-16T23:40:42+00:00",
+      "summary": "From Microsoft Ignite I’m here in San Francisco enjoying specialty lattes, fall-ish weather (I guess?), and all the excitement around Microsoft announcements at Ignite 2026. It’s a cool energy to be surrounded by so many people at organizations that are trying to innovate with AI for the era of AI. ",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Anna Hoffman"
+    },
+    {
+      "title": "MSVC Build Tools version 14.52 now generally available",
+      "link": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-version-14-52-now-generally-available/",
+      "published": "2026-11-16T22:17:16+00:00",
+      "summary": "Microsoft C++ (MSVC) Build Tools version 14.52 is now generally available as a long-term support (LTS) release. It is available with Visual Studio 2026 version 18.12 on the Stable Channel and Visual Studio 2026 LTSC version 18.11, both released on November 10. With this release, C++23 is ready for p",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "Russell Hadley"
+    },
+    {
+      "title": "MSVC Build Tools Preview updates – November 2026",
+      "link": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-november-2026/",
+      "published": "2026-11-13T18:12:10+00:00",
+      "summary": "The MSVC Build Tools Preview is updated regularly with the latest features and fixes from the MSVC development team. This post covers the last month’s updates of the Preview build tools, currently targeting the v14.53 release. This encompasses changes across the compiler frontend, backend, linker, s",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "Eric Brumer"
+    },
+    {
+      "title": "Bring Your Expertise to Git-Ape",
+      "link": "https://devblogs.microsoft.com/all-things-azure/bring-your-expertise-to-git-ape-the-platform-engineering-framework/",
+      "published": "2026-11-12T21:02:31+00:00",
+      "summary": "The new Community Skills Feature. Bring Your Expertise to Git-Ape Git-Ape’s community skills open the framework to the people who know the work best. Platform teams, partners, and specialists can turn their expertise into repeatable procedures that Git-Ape can discover and use—extending its capabili",
+      "blog": "All Things Azure",
+      "blogid": "allthingsazure",
+      "author": "davidwright, Arnaud Lheureux"
+    },
+    {
+      "title": "From AI ambition to business impact",
+      "link": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
+      "published": "2026-11-12T17:00:03+00:00",
+      "summary": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots. The question I hear in boardrooms now is different: How do we move from AI that impresses to AI that changes how the business actually runs? That is the question Microsoft ",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Rodrigo Kede Lima"
+    },
+    {
+      "title": "C++ Dynamic Debugging is now generally available",
+      "link": "https://devblogs.microsoft.com/cppblog/c-dynamic-debugging-is-now-generally-available/",
+      "published": "2026-11-12T16:49:13+00:00",
+      "summary": "Introduction We are excited to announce that C++ Dynamic Debugging is now generally available in all Visual Studio 2026 channels and the Microsoft C++ (MSVC) Build Tools version 14.52. In the traditional workflow for games or large applications, switching to a debug build gives you access to debug s",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "David Li"
+    },
+    {
+      "title": "Scaling AI value without losing control: Lessons from Frontier Firms",
+      "link": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
+      "published": "2026-11-12T16:00:02+00:00",
+      "summary": "Results are widespread. Value at scale is not, and that gap is what this year’s research from IDC, commissioned by Microsoft, set out to explain. In our fourth year commissioning IDC, more than 5,200 senior IT and business leaders across 28 industries shared what it takes to maximize value as AI sca",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Alysa Taylor"
+    },
+    {
+      "title": "Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion",
+      "link": "https://devblogs.microsoft.com/visualstudio/build-better-applications-with-bold-bi-a-visual-studio-subscriber-benefit-from-syncfusion/",
+      "published": "2026-11-12T15:00:31+00:00",
+      "summary": "I was talking with a developer recently about a project his team was working on. They’d built an application, connected their data sources, and had everything in working order. Then came another request from management: Could they add a dashboard within the app so users could actually see what was h",
+      "blog": "Visual Studio Blog",
+      "blogid": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Resources for the SQL AI Developer",
+      "link": "https://devblogs.microsoft.com/azure-sql/dp-800-sql-ai-certification/",
+      "published": "2026-11-11T22:48:44+00:00",
+      "summary": "I see three agentic stories shaping SQL’s future. Here’s how DP-800 connects the pieces and helps you build the skills to put SQL’s AI capabilities to work. The post Resources for the SQL AI Developer appeared first on Azure SQL Dev Corner.",
+      "blog": "Azure SQL Blog",
+      "blogid": "azuresql",
+      "author": "Jerry Nixon"
+    },
+    {
+      "title": "Bring Your Own Model is now generally available in Visual Studio",
+      "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
+      "published": "2026-11-11T17:00:48+00:00",
+      "summary": "Whether your team hosts its own AI models, you have an API key from a model provider, or you want to experiment with a model running on your machine, Bring Your Own Model (BYOM) lets you use those models without leaving Visual Studio. BYOM is now generally available in Visual Studio 18.12. Since the",
+      "blog": "Visual Studio Blog",
+      "blogid": "visualstudio",
+      "author": "Praveen Sethuraman"
+    },
+    {
+      "title": "Visual Studio Code 1.146",
+      "link": "https://code.visualstudio.com/updates/v1_146",
+      "published": "2026-11-11T17:00:00+00:00",
+      "summary": "Learn what's new in Visual Studio Code 1.146 Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Announcing PowerShell 7.7 GA Release",
+      "link": "https://devblogs.microsoft.com/powershell/announcing-powershell-7-7/",
+      "published": "2026-11-10T21:05:06+00:00",
+      "summary": "This post announces the General Availability (GA) of PowerShell 7.7, the next Standard Term Support (STS) release. The post Announcing PowerShell 7.7 GA Release appeared first on PowerShell Team.",
+      "blog": "PowerShell Blog",
+      "blogid": "powershell",
+      "author": "Jason Helmick"
+    },
+    {
+      "title": "Announcing Visual Studio 2026 LTSC 18.11",
+      "link": "https://devblogs.microsoft.com/visualstudio/announcing-visual-studio-2026-ltsc-1811/",
+      "published": "2026-11-10T18:06:36+00:00",
+      "summary": "Today, we are announcing Visual Studio 2026 Long-Term Servicing Channel (LTSC) 18.11 alongside Visual Studio 2026 18.12 on the Stable channel. LTSC 18.11 will receive two years of support, through November 14, 2028, rather than the one year of LTSC support we previously announced. If you are using V",
+      "blog": "Visual Studio Blog",
+      "blogid": "visualstudio",
+      "author": "Jamshed Damkewala"
+    },
+    {
+      "title": "Automatic MSBuild configuration for the Microsoft C++ Language Server in Copilot CLI",
+      "link": "https://devblogs.microsoft.com/cppblog/automatic-msbuild-configuration-for-the-microsoft-c-language-server-in-copilot-cli/",
+      "published": "2026-11-10T17:02:48+00:00",
+      "summary": "Accurate C++ code intelligence starts with understanding how your project builds. Compiler options, include paths, and preprocessor definitions all affect how the language server interprets your source files. A compilation database, such as compile_commands.json, provides that context, so that tools",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "Sinem Akinci"
+    },
+    {
+      "title": "Announcing .NET 11",
+      "link": "https://devblogs.microsoft.com/dotnet/announcing-dotnet-11/",
+      "published": "2026-11-10T16:11:00+00:00",
+      "summary": ".NET 11 is here with C# 15, faster developer tools, runtime and library improvements, and new capabilities for web, mobile, desktop, and AI apps. The post Announcing .NET 11 appeared first on .NET Blog.",
+      "blog": ".NET Blog",
+      "blogid": "dotnet",
+      "author": ".NET Team"
+    },
+    {
+      "title": "Flat and overlapping networks in Application Network",
+      "link": "https://blog.aks.azure.com/2026/11/09/appnet-network-names",
+      "published": "2026-11-09T00:00:00+00:00",
+      "summary": "Learn how Azure Kubernetes Application Network connects AKS clusters across flat and overlapping pod networks, and why network names do not create reachability.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Build the platform, not the plumbing, on AKS",
+      "link": "https://blog.aks.azure.com/2026/11/09/build-the-platform-not-the-plumbing",
+      "published": "2026-11-09T00:00:00+00:00",
+      "summary": "Why platform engineers should build internal developer platforms on AKS: let Azure run the undifferentiated work so your team can own the developer contract.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Java OpenJDK October 2026 Patch & Security Update",
+      "link": "https://devblogs.microsoft.com/java/java-openjdk-october-2026-patch-security-update/",
+      "published": "2026-11-06T23:56:56+00:00",
+      "summary": "Hello Java customers! We are happy to announce the latest October 2026 patch set update release for the Microsoft Build of OpenJDK. Check our release notes page for details on fixes and enhancements or download and install the binaries today. The source code of our builds are now available on GitHub",
+      "blog": "Java at Microsoft",
+      "blogid": "java",
+      "author": "Josh Martin-Jaffe"
+    },
+    {
+      "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
+      "link": "https://devblogs.microsoft.com/azure-sdk/microsoft-foundry-azure-developer-cli-ga/",
+      "published": "2026-11-05T19:39:43+00:00",
+      "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code. The post Microsoft Foundry extension for Azure Developer CLI is generally available appeared first on Azu",
+      "blog": "Azure SDK Blog",
+      "blogid": "azuresdk",
+      "author": "John Miller"
+    },
+    {
+      "title": "October 2026 Node.js vulnerabilities: Azure DevOps security guidance",
+      "link": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
+      "published": "2026-11-05T15:39:16+00:00",
+      "summary": "On October 21, 2026, the Node.js project released fixes for 10 vulnerabilities. These include flaws in DNS resolution and TLS certificate validation, along with a Brotli decompression bug that can corrupt memory and potentially allow code execution when an application processes attacker-controlled d",
+      "blog": "Azure DevOps Blog",
+      "blogid": "devops",
+      "author": "Josef Sin"
+    },
+    {
+      "title": "Important updates: GitHub Copilot support ending for JetBrains 2025.2.x",
+      "link": "https://devblogs.microsoft.com/java/important-updates-github-copilot-support-ending-for-jetbrains-2025-2-x/",
+      "published": "2026-11-05T02:24:27+00:00",
+      "summary": "Following our previous announcement about ending support for JetBrains 2025.1.x, we’re continuing to update the minimum supported IDE versions for GitHub Copilot. Our general principle is to support approximately one year of JetBrains IDE releases, allowing us to focus on newer platform capabilities",
+      "blog": "Java at Microsoft",
+      "blogid": "java",
+      "author": "Nick Zhu"
+    },
+    {
+      "title": "Introducing the AKS managed default domain",
+      "link": "https://blog.aks.azure.com/2026/11/05/aks-managed-default-domain",
+      "published": "2026-11-05T00:00:00+00:00",
+      "summary": "Use the AKS managed default domain to expose workloads over HTTPS with managed DNS and an automatically renewed, publicly trusted TLS certificate on Azure.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Intelligent Terminal 0.3: A new way to manage your tabs and agents",
+      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-a-new-way-to-see-and-manage-your-tabs-and-agents/",
+      "published": "2026-11-04T22:00:48+00:00",
+      "summary": "This is the biggest update to Intelligent Terminal since we launched. This release introduces the new sidebar for managing your tabs and agents, including recent agent sessions and agents running in other terminal windows. You also get rich tab information you can customize, global search, and a fil",
+      "blog": "Windows Command Line",
+      "blogid": "commandline",
+      "author": "Hamza Usmani"
+    },
+    {
+      "title": "Visual Studio Code 1.145",
+      "link": "https://code.visualstudio.com/updates/v1_145",
+      "published": "2026-11-04T17:00:00+00:00",
+      "summary": "Learn what's new in Visual Studio Code 1.145 Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Give your coding agent a head start with Microsoft Agent Framework skills for .NET and Python",
+      "link": "https://devblogs.microsoft.com/agent-framework/give-your-coding-agent-a-head-start-with-microsoft-agent-framework-skills-for-net-and-python/",
+      "published": "2026-11-04T15:35:49+00:00",
+      "summary": "We have added installable Microsoft Agent Framework builder skills for .NET and Python. They give coding agents Microsoft-maintained guidance for building and modifying Agent Framework applications, from choosing the right pattern to wiring tools, sessions, workflows, and hosting. These are developm",
+      "blog": "Agent Framework Blog",
+      "blogid": "agentframework",
+      "author": "Eduard van Valkenburg, Wes Steyn"
+    },
+    {
+      "title": "GitHub Copilot is now a default agent in JetBrains Air",
+      "link": "https://devblogs.microsoft.com/java/github-copilot-jetbrains-air/",
+      "published": "2026-11-03T23:11:50+00:00",
+      "summary": "GitHub Copilot is now available in the JetBrains Air as a default agent. Select GitHub Copilot as your agent, delegate coding tasks, and work through results without leaving your IDE. All you need to get started is a GitHub Copilot subscription: Built in collaboration with JetBrains and powered by A",
+      "blog": "Java at Microsoft",
+      "blogid": "java",
+      "author": "Hang Wang, Jun Han, Ji Dong"
+    },
+    {
+      "title": "Go beyond the basics: Explore specialized Azure plugins for your AI agent",
+      "link": "https://devblogs.microsoft.com/azure-sdk/explore-specialized-azure-plugins-for-your-ai-agent/",
+      "published": "2026-11-03T16:00:22+00:00",
+      "summary": "Explore six specialized Azure plugins for AKS operations, cost management, Advisor recommendations, Kusto graph analysis, Azure Local, and Foundry IQ, with example prompts and installation commands. The post Go beyond the basics: Explore specialized Azure plugins for your AI agent appeared first on ",
+      "blog": "Azure SDK Blog",
+      "blogid": "azuresdk",
+      "author": "Yun Jung Choi"
+    },
+    {
+      "title": "ChatGPT runs on Azure Cosmos DB. Prove you can build what’s next.",
+      "link": "https://devblogs.microsoft.com/cosmosdb/chatgpt-runs-on-azure-cosmos-db-prove-you-can-build-whats-next/",
+      "published": "2026-11-03T14:59:50+00:00",
+      "summary": "Take the newly AI-focused DP-420 exam free at Microsoft Ignite—or take the certification exam today and save 50% through Data Days. OpenAI’s storage platform uses Azure Cosmos DB to help serve products used by more than one billion people each week. If you want to build AI applications at that kind ",
+      "blog": "Azure Cosmos DB Blog",
+      "blogid": "cosmosdb",
+      "author": "Azure Cosmos DB Team"
+    },
+    {
+      "title": "What's new in AKS Automatic: migration, SLAs, and more",
+      "link": "https://blog.aks.azure.com/2026/11/02/automatic-enhancements",
+      "published": "2026-11-02T00:00:00+00:00",
+      "summary": "Explore the latest AKS Automatic improvements: preview migration, a managed system components SLA, native Terraform support, and flexible workload guardrails.",
+      "blog": "AKS Blog",
+      "blogid": "aksblog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Everything released in October 2026 for Azure Developer CLI",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-october-2026/",
+      "published": "2026-10-30T19:02:14+00:00",
+      "summary": "The October recap for the Azure Developer CLI (`azd`). Preview service deployments before making changes, deploy to Container Apps express, remove stored environment values, and use extension-defined infrastructure providers in generated pipelines. Extension APIs gain stable contracts, and provision",
+      "blog": "Azure SDK Blog",
+      "blogid": "azuresdk",
+      "author": "Kristen Womack"
+    },
+    {
+      "title": "What’s New in vcpkg (Oct 2026)",
+      "link": "https://devblogs.microsoft.com/cppblog/whats-new-in-vcpkg-oct-2026/",
+      "published": "2026-10-29T17:58:54+00:00",
+      "summary": "This blog post summarizes changes to the vcpkg package manager as part of the 2026-10-16 registry release and the 2026-09-26 tool release. These updates include configurable binary-cache compression, improved cache reliability and diagnostics, Boost 1.92, and other improvements and bug fixes. There ",
+      "blog": "C++ Blog",
+      "blogid": "cppblog",
+      "author": "Augustin Popa"
+    },
+    {
+      "title": "Visual Studio Code 1.144",
+      "link": "https://code.visualstudio.com/updates/v1_144",
+      "published": "2026-10-28T17:00:00+00:00",
+      "summary": "Learn what's new in Visual Studio Code 1.144 Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
+      "link": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
+      "published": "2026-10-28T16:51:35+00:00",
+      "summary": "If you want to compete, you need to be multi-model. And if you want to take advantage of everything that different AI models have to offer, you need a great harness. But building one that works seamlessly across multiple models and surfaces is incredibly hard. You need to solve for performance, qual",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Tina Schuchman CVP, Foundry and Vladimir Fedorov, CTO, GitHub"
+    },
+    {
+      "title": "Azure SDK Release (October 2026)",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-october-2026/",
+      "published": "2026-10-28T15:00:44+00:00",
+      "summary": "October's Azure SDK highlights include Azure Core authentication updates, managed identity improvements for Python and Java, and the first stable Cosmos DB libraries for Rust. The post Azure SDK Release (October 2026) appeared first on Azure SDK Blog.",
+      "blog": "Azure SDK Blog",
+      "blogid": "azuresdk",
+      "author": "Sandeep Sen"
+    },
+    {
+      "title": "VS Code Wrapped: GitHub Universe 2026",
+      "link": "https://code.visualstudio.com/blogs/2026/10/28/vscode-wrapped",
+      "published": "2026-10-28T00:00:00+00:00",
+      "summary": "Explore how VS Code evolved between GitHub Universe 2025 and 2026, with new ways to code, collaborate with agents, and manage work across tools and environments. Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Hailey Victory"
+    },
+    {
+      "title": "Azure DevOps Server RC (26H2) Is Now Available",
+      "link": "https://devblogs.microsoft.com/devops/azure-devops-server-rc-26h2-is-now-available/",
+      "published": "2026-10-27T20:31:59+00:00",
+      "summary": "Today we’re releasing the release candidate (RC) of the next Azure DevOps Server release. It brings new features previously available in our hosted version, along with security and quality improvements. You can download Azure DevOps Server RC (26H2) today. A direct upgrade to Azure DevOps Server RC ",
+      "blog": "Azure DevOps Blog",
+      "blogid": "devops",
+      "author": "Gloridel Morales"
+    },
+    {
+      "title": "The platform approach to becoming Frontier",
+      "link": "https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier/",
+      "published": "2026-10-27T16:01:38+00:00",
+      "summary": "Last year at Ignite, we introduced the concept of Frontier Transformation and how it is different from any technology-led pursuit, because it requires us to focus on business outcomes first. It starts with a simple idea: technology was invented to serve humanity, not the other way around. There is n",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Judson Althoff"
+    },
+    {
+      "title": "Introducing a Voluntary Exit Offer",
+      "link": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/",
+      "published": "2026-10-26T15:33:56+00:00",
+      "summary": "Amy Coleman, Executive Vice President and Chief People Officer, shared the below communication with Microsoft employees today. Today, we’re introducing a new Voluntary Exit Offer (VEO) to eligible employees within participating organizations. This offer gives eligible employees who may be considerin",
+      "blog": "Microsoft Official Blog",
+      "blogid": "msblog",
+      "author": "Amy Coleman"
+    },
+    {
+      "title": "Tune GitHub Copilot Inline Suggestions with Configurable Eagerness",
+      "link": "https://code.visualstudio.com/blogs/2026/10/27/configurable-eagerness",
+      "published": "2026-10-26T00:00:00+00:00",
+      "summary": "Choose how proactively Copilot offers inline suggestions. Read the full article",
+      "blog": "VS Code Blog",
+      "blogid": "vscode",
+      "author": "Ben Steenhoek, Ulugbek Abdullaev"
     }
   ],
   "categories": {
