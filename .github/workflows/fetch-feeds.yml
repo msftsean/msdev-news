@@ -1,0 +1,69 @@
+name: Fetch Microsoft Dev Blog Feeds
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: pages-feed
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        if: github.event_name != 'push'
+        run: python -m pip install -r scripts/requirements.txt
+
+      - name: Fetch feeds
+        if: github.event_name != 'push'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python scripts/fetch_feeds.py
+          python -c "import json, xml.etree.ElementTree as ET; d = json.load(open('data/feeds.json', encoding='utf-8')); assert d['totalarticles'] > 0 and len(d['articles']) == d['totalarticles']; assert len(ET.parse('data/feed.xml').findall('./channel/item')) == min(d['totalarticles'], 100)"
+
+      - name: Commit generated feeds
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feeds.json data/feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Update developer feeds"
+            git push origin HEAD:main
+          fi
+
+      - name: Prepare site
+        run: |
+          mkdir _site
+          cp index.html manifest.json sw.js _site/
+          cp -R css data icons js _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy site
+        id: deploy
+        uses: actions/deploy-pages@v4

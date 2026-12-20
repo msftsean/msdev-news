@@ -37,7 +37,7 @@ A daily-updated aggregator that pulls from **55+ official Microsoft developer bl
 ### 1. Fork this repo
 
 ### 2. Enable GitHub Pages
-Go to Settings → Pages → Source: `main` branch, root `/`
+Go to Settings → Pages → Source: **GitHub Actions**. The workflow publishes the site from `main`.
 
 ### 3. (Optional) Add AI Summaries
 Go to Settings → Secrets → Actions → New secret:
@@ -47,7 +47,9 @@ Go to Settings → Secrets → Actions → New secret:
 ### 4. Run the first fetch
 Go to Actions → "Fetch Microsoft Dev Blog Feeds" → Run workflow
 
-That's it. The feed auto-updates daily at 7 AM EST.
+📅 The workflow is scheduled daily at 12:00 UTC: 7:00 AM Eastern Standard Time or
+8:00 AM Eastern Daylight Time. GitHub Actions may delay scheduled runs. Pushes
+to `main` also publish the site, without fetching feeds.
 
 ## Run Locally
 
