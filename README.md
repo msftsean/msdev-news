@@ -1,10 +1,10 @@
 # Microsoft Dev News Feed
 
-A daily-updated aggregator that pulls from **55+ official Microsoft developer blogs** across Azure, .NET, GitHub, VS Code, and the broader Microsoft dev ecosystem. One clean, searchable interface. No accounts, no tracking.
+A daily-updated aggregator that pulls from **30+ official Microsoft and GitHub sources** across Azure, .NET, GitHub, VS Code, and the broader Microsoft dev ecosystem. One clean, searchable interface. No accounts, no tracking.
 
 ## What it does
 
-- Aggregates RSS feeds from 55+ Microsoft developer blogs daily
+- Aggregates official Microsoft and GitHub feeds daily
 - Deduplicates content and filters to the last 30 days
 - Presents articles in a polished, searchable interface
 - Generates its own RSS feed so you can subscribe
@@ -14,15 +14,22 @@ A daily-updated aggregator that pulls from **55+ official Microsoft developer bl
 
 | Category | Blogs |
 |----------|-------|
-| Azure & Cloud | Azure Compute, Azure Infrastructure, Azure Architecture, Azure Arc, Azure Storage, Azure Networking, AKS, and more |
-| AI & Machine Learning | Azure AI, Azure Databricks, Cosmos DB, Microsoft Foundry, Agent Framework, AutoGen |
+| Azure & Cloud | Microsoft Azure Blog, All Things Azure, AKS |
+| AI & Machine Learning | Cosmos DB, Microsoft Foundry, Agent Framework, AutoGen |
 | Developer Tools | Visual Studio, VS Code, Azure DevOps, Azure SDK, Command Line, ISE |
 | Languages & Frameworks | .NET, TypeScript, C++, Python, Java, PowerShell, .NET Aspire |
 | GitHub | GitHub Blog, GitHub Changelog |
-| Security | Microsoft Security Blog, Security & Compliance |
+| Security | Microsoft Security Blog |
 | Platform & Identity | Microsoft 365 Dev, Identity Blog |
-| Operations | Governance & Management, Observability, FinOps |
-| Community | Linux & Open Source, Official Microsoft Blog, Windows Blog |
+| GitHub Projects | Squad Blog |
+| News | Official Microsoft Blog, Windows Blog |
+
+Only explicitly approved Microsoft and GitHub publishing hosts are accepted.
+HTTP redirects for feeds and article links must stay on an approved host;
+unreachable articles are excluded. Microsoft Tech Community and personal blogs
+are excluded because hosting or individual affiliation alone does not verify
+official editorial origin. This checks provenance, not factual accuracy; it
+cannot detect later destination changes or client-side redirects.
 
 ## Tech Stack
 

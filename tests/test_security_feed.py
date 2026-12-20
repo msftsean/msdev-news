@@ -16,7 +16,7 @@ class SecurityFeedTests(unittest.TestCase):
           <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate></item>
         </channel></rss>""")
         with patch("scripts.fetch_feeds.OTHER_BLOGS", {"microsoftsecurity": source}), \
-                patch("scripts.fetch_feeds.feedparser.parse", return_value=feed), \
+                patch("scripts.fetch_feeds.parse_official_feed", return_value=feed), \
                 patch("scripts.fetch_feeds.time.sleep"):
             articles = fetch_other_blogs()
         self.assertIn("microsoftsecurity", CATEGORIES["Security"])

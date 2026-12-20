@@ -11,46 +11,17 @@ import os
 import re
 import time
 import html
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from xml.etree.ElementTree import Element, SubElement, ElementTree, tostring
 from email.utils import parsedate_to_datetime, format_datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
+from urllib.error import HTTPError, URLError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 # ─── Feed Configuration ───────────────────────────────────────────────────────
-
-# Microsoft Tech Community blogs (board ID → display name)
-TC_RSS_URL = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id={board}"
-TC_BLOGS = {
-    "AzureAI":                       "Azure AI",
-    "azure-ai-services":             "Azure AI Services",
-    "analyticsonazure":              "Analytics on Azure",
-    "appsonazureblog":               "Apps on Azure",
-    "azurearcblog":                  "Azure Arc",
-    "azurearchitectureblog":         "Azure Architecture",
-    "azurecompute":                  "Azure Compute",
-    "azureconfidentialcomputingblog": "Confidential Computing",
-    "azure-databricks":              "Azure Databricks",
-    "azuregovernanceandmanagementblog": "Governance & Management",
-    "azure-customer-innovation-blog":  "Customer Innovation",
-    "azureinfrastructureblog":       "Azure Infrastructure",
-    "integrationsonazureblog":       "Integrations on Azure",
-    "azuremigrationblog":            "Azure Migration",
-    "azurenetworkingblog":           "Azure Networking",
-    "azureobservabilityblog":        "Azure Observability",
-    "azurepaasklog":                 "Azure PaaS",
-    "azurestackblog":                "Azure Stack",
-    "azurestorageblog":              "Azure Storage",
-    "finopsblog":                    "FinOps",
-    "azuretoolsblog":                "Azure Tools",
-    "azurevirtualdesktopblog":       "Azure Virtual Desktop",
-    "linuxandopensourceblog":        "Linux & Open Source",
-    "azuredevcommunity":             "Azure Dev Community",
-    "fasttrackforazureblog":         "FastTrack for Azure",
-    "windowsitproblog":              "Windows IT Pro",
-    "microsoft-security-and-compliance": "Security & Compliance",
-}
 
 # Microsoft DevBlogs (slug → (display name, feed URL))
 DEVBLOGS = {
@@ -91,13 +62,6 @@ OTHER_BLOGS = {
 # AKS Blog
 AKS_BLOG_FEED = "https://blog.aks.azure.com/rss.xml"
 
-# Microsoft-friendly bloggers & developer advocates (slug → (display name, feed URL))
-BLOGGERS = {
-    "hanselman":    ("Scott Hanselman",      "https://www.hanselman.com/blog/feed/rss"),
-    "burkeholland": ("Burke Holland",         "https://burkeholland.github.io/feed.xml"),
-    "kedashakerr":  ("Kedasha Kerr",          "https://github.blog/author/ladykerr/feed/"),
-}
-
 # Blogs without RSS feeds (scraped from HTML)
 HTML_BLOGS = {
     "squadblog": {
@@ -112,19 +76,14 @@ HTML_BLOGS = {
 
 CATEGORIES = {
     "Azure & Cloud": [
-        "azurecompute", "azurevirtualdesktopblog", "azureinfrastructureblog",
-        "azurearchitectureblog", "azure-customer-innovation-blog", "azurenetworkingblog",
-        "azurestackblog", "azurestorageblog", "azurearcblog", "azuremigrationblog",
-        "allthingsazure", "azureblog", "fasttrackforazureblog", "azurepaasklog",
-        "appsonazureblog", "integrationsonazureblog", "aksblog",
+        "allthingsazure", "azureblog", "aksblog",
     ],
     "AI & Machine Learning": [
-        "AzureAI", "azure-ai-services", "analyticsonazure", "azure-databricks",
         "foundry", "agentframework", "autogen", "cosmosdb", "azuresql",
     ],
     "Developer Tools": [
         "visualstudio", "vscode", "commandline", "devops", "azuresdk",
-        "azuretoolsblog", "azuredevcommunity", "ise", "engineering",
+        "ise", "engineering",
     ],
     "Languages & Frameworks": [
         "dotnet", "typescript", "cppblog", "python", "java", "powershell",
@@ -134,27 +93,79 @@ CATEGORIES = {
         "github", "ghchangelog",
     ],
     "Security": [
-        "microsoftsecurity", "microsoft-security-and-compliance",
+        "microsoftsecurity",
     ],
     "Platform & Identity": [
         "microsoft365dev", "identity",
     ],
-    "Operations & Management": [
-        "azuregovernanceandmanagementblog", "azureobservabilityblog", "finopsblog",
-        "windowsitproblog",
-    ],
     "Community & News": [
-        "linuxandopensourceblog", "msblog", "windowsblog",
-        "azureconfidentialcomputingblog",
+        "msblog", "windowsblog",
     ],
-    "Voices & Advocates": [
-        "hanselman", "burkeholland", "kedashakerr", "squadblog",
+    "GitHub Projects": [
+        "squadblog",
     ],
 }
 
 
 # ─── User-Agent for requests ──────────────────────────────────────────────────
 USER_AGENT = "MSDevNewsFeed/1.0 (+https://github.com/msdev-news-feed)"
+
+OFFICIAL_HOSTS = {
+    "devblogs.microsoft.com", "www.microsoft.com", "azure.microsoft.com",
+    "blogs.microsoft.com", "blogs.windows.com", "code.visualstudio.com",
+    "github.blog", "blog.github.com", "blog.aks.azure.com",
+}
+
+
+def is_official_url(url):
+    try:
+        parts = urlsplit(url)
+        if (parts.scheme != "https" or not parts.hostname or parts.username
+                or parts.password or parts.port not in (None, 443)):
+            return False
+        if parts.hostname == "github.github.com":
+            return bool(re.fullmatch(r"/squad/blog/(?:[A-Za-z0-9][A-Za-z0-9_-]*/?)?", parts.path))
+        return parts.hostname in OFFICIAL_HOSTS
+    except ValueError:
+        return False
+
+
+class OfficialRedirects(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not is_official_url(newurl):
+            raise URLError(f"Unverified redirect: {newurl}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def open_official_url(url, method="GET"):
+    if not is_official_url(url):
+        raise ValueError(f"Unverified URL: {url}")
+    request = Request(url, headers={"User-Agent": USER_AGENT}, method=method)
+    return build_opener(OfficialRedirects()).open(request, timeout=15)
+
+
+def parse_official_feed(url):
+    with open_official_url(url) as response:
+        return feedparser.parse(response.read())
+
+
+def verify_article(article):
+    url = article["link"]
+    try:
+        try:
+            response = open_official_url(url, method="HEAD")
+        except HTTPError as exc:
+            if exc.code not in (403, 405):
+                raise
+            response = open_official_url(url)
+        with response:
+            resolved = response.geturl()
+        if not is_official_url(resolved):
+            raise ValueError(f"Unverified destination: {resolved}")
+        return {**article, "link": resolved}
+    except (ValueError, URLError, TimeoutError, OSError) as exc:
+        print(f"  Excluded article {url}: {exc}")
+        return None
 
 
 # ─── Helper Functions ─────────────────────────────────────────────────────────
@@ -220,39 +231,12 @@ def get_entry_author(entry):
 
 # ─── Feed Fetchers ────────────────────────────────────────────────────────────
 
-def fetch_tech_community_feeds():
-    """Fetch articles from Microsoft Tech Community blogs."""
-    articles = []
-    for board_id, display_name in TC_BLOGS.items():
-        url = TC_RSS_URL.format(board=board_id)
-        try:
-            feed = feedparser.parse(url, agent=USER_AGENT)
-            for entry in feed.entries:
-                summary = clean_html(
-                    entry.get("summary", "") or entry.get("description", "")
-                )
-                articles.append({
-                    "title": entry.get("title", "Untitled"),
-                    "link": entry.get("link", ""),
-                    "published": get_entry_date(entry),
-                    "summary": summary,
-                    "blog": display_name,
-                    "blogid": board_id,
-                    "author": get_entry_author(entry),
-                })
-            print(f"  ✓ Tech Community: {display_name} ({len(feed.entries)} articles)")
-        except Exception as e:
-            print(f"  ✗ Tech Community: {display_name} - Error: {e}")
-        time.sleep(0.3)
-    return articles
-
-
 def fetch_devblogs_feeds():
     """Fetch articles from Microsoft DevBlogs."""
     articles = []
     for slug, (display_name, feed_url) in DEVBLOGS.items():
         try:
-            feed = feedparser.parse(feed_url, agent=USER_AGENT)
+            feed = parse_official_feed(feed_url)
             for entry in feed.entries:
                 summary = clean_html(
                     entry.get("summary", "") or entry.get("description", "")
@@ -278,7 +262,7 @@ def fetch_other_blogs():
     articles = []
     for slug, (display_name, feed_url) in OTHER_BLOGS.items():
         try:
-            feed = feedparser.parse(feed_url, agent=USER_AGENT)
+            feed = parse_official_feed(feed_url)
             for entry in feed.entries:
                 summary = clean_html(
                     entry.get("summary", "") or entry.get("description", "")
@@ -303,7 +287,7 @@ def fetch_aks_blog():
     """Fetch articles from the AKS blog."""
     articles = []
     try:
-        feed = feedparser.parse(AKS_BLOG_FEED, agent=USER_AGENT)
+        feed = parse_official_feed(AKS_BLOG_FEED)
         for entry in feed.entries:
             summary = clean_html(
                 entry.get("summary", "") or entry.get("description", "")
@@ -421,45 +405,16 @@ def parse_squad_posts(page_html, slug, config):
 
 def fetch_html_blogs():
     """Fetch articles from blogs that don't have RSS feeds (HTML scraping)."""
-    import urllib.request
-
     articles = []
     for slug, config in HTML_BLOGS.items():
         try:
-            req = urllib.request.Request(config["index_url"], headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=15) as resp:
+            with open_official_url(config["index_url"]) as resp:
                 page_html = resp.read().decode("utf-8", errors="replace")
             posts = parse_squad_posts(page_html, slug, config)
             articles.extend(posts)
             print(f"  ✓ HTML Blog: {config['name']} ({len(posts)} articles)")
         except Exception as e:
             print(f"  ✗ HTML Blog: {config['name']} - Error: {e}")
-    return articles
-
-
-def fetch_bloggers():
-    """Fetch articles from Microsoft-friendly bloggers and developer advocates."""
-    articles = []
-    for slug, (display_name, feed_url) in BLOGGERS.items():
-        try:
-            feed = feedparser.parse(feed_url, agent=USER_AGENT)
-            for entry in feed.entries:
-                summary = clean_html(
-                    entry.get("summary", "") or entry.get("description", "")
-                )
-                articles.append({
-                    "title": entry.get("title", "Untitled"),
-                    "link": entry.get("link", ""),
-                    "published": get_entry_date(entry),
-                    "summary": summary,
-                    "blog": display_name,
-                    "blogid": slug,
-                    "author": display_name,
-                })
-            print(f"  ✓ Blogger: {display_name} ({len(feed.entries)} articles)")
-        except Exception as e:
-            print(f"  ✗ Blogger: {display_name} - Error: {e}")
-        time.sleep(0.5)
     return articles
 
 
@@ -643,9 +598,6 @@ def main():
     print(f"\nStarted: {datetime.now(timezone.utc).isoformat()}")
 
     # Fetch from all sources
-    print("\n── Fetching Tech Community feeds ──")
-    tc_articles = fetch_tech_community_feeds()
-
     print("\n── Fetching DevBlogs feeds ──")
     db_articles = fetch_devblogs_feeds()
 
@@ -655,14 +607,11 @@ def main():
     print("\n── Fetching AKS Blog ──")
     aks_articles = fetch_aks_blog()
 
-    print("\n── Fetching blogger feeds ──")
-    blogger_articles = fetch_bloggers()
-
     print("\n── Fetching HTML blogs (no RSS) ──")
     html_articles = fetch_html_blogs()
 
     # Combine all articles
-    all_articles = tc_articles + db_articles + other_articles + aks_articles + blogger_articles + html_articles
+    all_articles = db_articles + other_articles + aks_articles + html_articles
     print(f"\n── Processing ──")
     print(f"Total raw articles: {len(all_articles)}")
 
@@ -686,6 +635,12 @@ def main():
     if filtered:
         print(f"Filtered out {filtered} duplicate/older-than-30-days articles")
     print(f"Unique articles (last 30 days): {len(unique_articles)}")
+
+    with ThreadPoolExecutor(max_workers=12) as executor:
+        verified = executor.map(verify_article, unique_articles)
+        unique_articles = [article for article in verified if article is not None]
+    unique_articles = list({article["link"]: article for article in reversed(unique_articles)}.values())[::-1]
+    print(f"Verified official articles: {len(unique_articles)}")
 
     # Generate AI summaries for articles missing descriptions
     unique_articles = generate_ai_summaries(unique_articles)
@@ -714,11 +669,9 @@ def main():
 
     # Stats
     print(f"\n── Statistics ──")
-    print(f"Tech Community: {len(tc_articles)} articles from {len(TC_BLOGS)} blogs")
     print(f"DevBlogs:       {len(db_articles)} articles from {len(DEVBLOGS)} blogs")
     print(f"Other Blogs:    {len(other_articles)} articles from {len(OTHER_BLOGS)} blogs")
     print(f"AKS Blog:       {len(aks_articles)} articles")
-    print(f"Bloggers:       {len(blogger_articles)} articles from {len(BLOGGERS)} bloggers")
     print(f"HTML Blogs:     {len(html_articles)} articles from {len(HTML_BLOGS)} blogs")
     print(f"Total unique:   {len(unique_articles)} articles")
     print(f"\nCompleted: {datetime.now(timezone.utc).isoformat()}")
