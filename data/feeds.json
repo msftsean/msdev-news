@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-20T18:40:49.654753+00:00",
-  "totalarticles": 199,
+  "lastupdated": "2026-12-20T18:57:45.515536+00:00",
+  "totalarticles": 198,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -1783,15 +1783,6 @@
       "blog": "Confidential Computing",
       "blogid": "azureconfidentialcomputingblog",
       "author": "michamcr"
-    },
-    {
-      "title": "Copilot Code Reviews for Azure Repos is generally available",
-      "link": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
-      "published": "2026-11-20T18:41:47+00:00",
-      "summary": "Copilot Code Review for Azure Repos is now generally available. Use GitHub Copilot to review pull requests, identify issues, and suggest code changes. The post Copilot Code Reviews for Azure Repos is generally available appeared first on Azure DevOps Blog.",
-      "blog": "Azure DevOps Blog",
-      "blogid": "devops",
-      "author": "Dan Hellem"
     }
   ],
   "categories": {
