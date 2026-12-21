@@ -1,5 +1,5 @@
 {
-  "lastupdated": "2026-12-20T19:25:25.279994+00:00",
+  "lastupdated": "2026-12-21T12:08:52.104499+00:00",
   "totalarticles": 181,
   "articles": [
     {
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "published": "2026-12-21T08:46:08+00:00",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogid": "ghchangelog",
+      "author": "Microsoft"
     },
     {
       "title": "GitHub Copilot models deprecated on December 18, 2026",
@@ -151,15 +160,6 @@
       "link": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
       "published": "2026-12-17T20:17:50+00:00",
       "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogid": "ghchangelog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "published": "2026-12-17T17:45:23+00:00",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogid": "ghchangelog",
       "author": "Microsoft"
