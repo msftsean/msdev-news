@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-22T12:08:31.046972+00:00",
-  "totalarticles": 186,
+  "lastupdated": "2026-12-23T12:08:59.774969+00:00",
+  "totalarticles": 188,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,78 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "2026-12-23T03:35:12+00:00",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Microsoft Security Research"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "2026-12-23T02:43:08+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "Microsoft Security Research"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it ",
+      "blog": "All Things Azure",
+      "blogid": "allthingsazure",
+      "author": "Ricardo M. Martins"
+    },
+    {
+      "title": "The Workaround That Outlived the Problem",
+      "link": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/",
+      "published": "2026-12-22T22:30:52+00:00",
+      "summary": "Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobod",
+      "blog": "Visual Studio Blog",
+      "blogid": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Secret scanning adds a detector for Confluent",
+      "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "published": "2026-12-22T17:07:53+00:00",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogid": "ghchangelog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "Public monitoring adds alerts for generic patterns",
+      "link": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "published": "2026-12-22T17:03:34+00:00",
+      "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogid": "ghchangelog",
+      "author": "Microsoft"
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "blog": "GitHub Blog",
+      "blogid": "github",
+      "author": "Tobias Tschuemperlin"
+    },
+    {
+      "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+      "link": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/",
+      "published": "2026-12-22T11:35:42+00:00",
+      "summary": "PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesigned Performance Monitor, Paste as JPG, and a WinUI 3 Workspaces editor. The post PowerToys 0.103 is here: a big reliability push, a Command Palette t",
+      "blog": "Windows Command Line",
+      "blogid": "commandline",
+      "author": "Niels Laute"
     },
     {
       "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
@@ -120,6 +192,15 @@
       "author": "Microsoft"
     },
     {
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Naomi Moneypenny"
+    },
+    {
       "title": "Code scanning webhook for completed SARIF uploads",
       "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "published": "2026-12-21T08:46:08+00:00",
@@ -217,24 +298,6 @@
       "blog": "GitHub Blog",
       "blogid": "github",
       "author": "Sylwia Budzynska"
-    },
-    {
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "published": "2026-12-18T13:37:18+00:00",
-      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogid": "ghchangelog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "published": "2026-12-18T13:32:36+00:00",
-      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogid": "ghchangelog",
-      "author": "Microsoft"
     },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -552,15 +615,6 @@
       "author": "Ron Pessner"
     },
     {
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "published": "2026-12-11T21:40:18+00:00",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Micr",
-      "blog": "Microsoft Security Blog",
-      "blogid": "microsoftsecurity",
-      "author": "Jeremiah Jasmin"
-    },
-    {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
       "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
       "published": "2026-12-11T17:05:24+00:00",
@@ -577,15 +631,6 @@
       "blog": "Windows Blog",
       "blogid": "windowsblog",
       "author": "cstewart"
-    },
-    {
-      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "published": "2026-12-11T17:00:00+00:00",
-      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to ma",
-      "blog": "Microsoft Security Blog",
-      "blogid": "microsoftsecurity",
-      "author": "Microsoft Threat Intelligence"
     },
     {
       "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
@@ -705,15 +750,6 @@
       "author": "Maneesh Sah"
     },
     {
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "published": "2026-12-09T17:01:50+00:00",
-      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub B",
-      "blog": "GitHub Blog",
-      "blogid": "github",
-      "author": "Shilpa Kumari"
-    },
-    {
       "title": "Visual Studio Code 1.150",
       "link": "https://code.visualstudio.com/updates/v1_150",
       "published": "2026-12-09T17:00:00+00:00",
@@ -726,7 +762,7 @@
       "title": "December patches for Azure DevOps Server",
       "link": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
       "published": "2026-12-09T01:09:05+00:00",
-      "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release",
+      "summary": "Known issue: We are aware of an issue in Patch 10 affecting live updates in Sprint Taskboards and Kanban Boards. Users may see a “Live updates are not available” message, and changes to boards may not appear automatically. As a temporary workaround, users can refresh the page to see the latest chang",
       "blog": "Azure DevOps Blog",
       "blogid": "devops",
       "author": "Gloridel Morales"
@@ -1344,15 +1380,6 @@
       "author": "Troy Johnson"
     },
     {
-      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-      "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
-      "published": "2026-11-17T18:20:00+00:00",
-      "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared first on Microsoft Azure Blog.",
-      "blog": "Microsoft Azure Blog",
-      "blogid": "azureblog",
-      "author": "Rani Borkar"
-    },
-    {
       "title": "SqlPackage Deployment History and Fast Comparison Preview",
       "link": "https://devblogs.microsoft.com/azure-sql/sqlpackage-deployment-history-and-fast-comparison-preview/",
       "published": "2026-11-17T03:11:04+00:00",
@@ -1432,15 +1459,6 @@
       "blog": "Visual Studio Blog",
       "blogid": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "Bring Your Own Model is now generally available in Visual Studio",
-      "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
-      "published": "2026-11-11T17:00:48+00:00",
-      "summary": "Whether your team hosts its own AI models, you have an API key from a model provider, or you want to experiment with a model running on your machine, Bring Your Own Model (BYOM) lets you use those models without leaving Visual Studio. BYOM is now generally available in Visual Studio 18.12. Since the",
-      "blog": "Visual Studio Blog",
-      "blogid": "visualstudio",
-      "author": "Praveen Sethuraman"
     },
     {
       "title": "Visual Studio Code 1.146",
