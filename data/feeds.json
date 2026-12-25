@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-24T12:08:37.587279+00:00",
-  "totalarticles": 187,
+  "lastupdated": "2026-12-25T12:08:34.963539+00:00",
+  "totalarticles": 186,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "published": "2026-12-24T19:35:18+00:00",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Bl",
+      "blog": "GitHub Changelog",
+      "blogid": "ghchangelog",
+      "author": "Microsoft"
     },
     {
       "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
@@ -241,15 +250,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "published": "2026-12-18T19:18:01+00:00",
       "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogid": "ghchangelog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "published": "2026-12-18T19:13:01+00:00",
-      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog.",
       "blog": "GitHub Changelog",
       "blogid": "ghchangelog",
       "author": "Microsoft"
@@ -1675,15 +1675,6 @@
       "blog": "Microsoft Official Blog",
       "blogid": "msblog",
       "author": "Amy Coleman"
-    },
-    {
-      "title": "Tune GitHub Copilot Inline Suggestions with Configurable Eagerness",
-      "link": "https://code.visualstudio.com/blogs/2026/10/27/configurable-eagerness",
-      "published": "2026-10-26T00:00:00+00:00",
-      "summary": "Choose how proactively Copilot offers inline suggestions. Read the full article",
-      "blog": "VS Code Blog",
-      "blogid": "vscode",
-      "author": "Ben Steenhoek, Ulugbek Abdullaev"
     }
   ],
   "categories": {
