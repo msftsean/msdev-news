@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-25T12:08:34.963539+00:00",
-  "totalarticles": 186,
+  "lastupdated": "2026-12-26T12:07:58.574028+00:00",
+  "totalarticles": 185,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -1666,15 +1666,6 @@
       "blog": "Microsoft Official Blog",
       "blogid": "msblog",
       "author": "Judson Althoff"
-    },
-    {
-      "title": "Introducing a Voluntary Exit Offer",
-      "link": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/",
-      "published": "2026-10-26T15:33:56+00:00",
-      "summary": "Amy Coleman, Executive Vice President and Chief People Officer, shared the below communication with Microsoft employees today. Today, we’re introducing a new Voluntary Exit Offer (VEO) to eligible employees within participating organizations. This offer gives eligible employees who may be considerin",
-      "blog": "Microsoft Official Blog",
-      "blogid": "msblog",
-      "author": "Amy Coleman"
     }
   ],
   "categories": {
