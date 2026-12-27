@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-26T12:07:58.574028+00:00",
-  "totalarticles": 185,
+  "lastupdated": "2026-12-27T12:08:16.708994+00:00",
+  "totalarticles": 183,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "published": "2026-12-26T20:43:11+00:00",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogid": "ghchangelog",
+      "author": "Microsoft"
     },
     {
       "title": "Automations cron trigger and more in Copilot for JetBrains",
@@ -55,6 +64,15 @@
       "blog": "Microsoft Security Blog",
       "blogid": "microsoftsecurity",
       "author": "Microsoft Security Research"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it ",
+      "blog": "All Things Azure",
+      "blogid": "allthingsazure",
+      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -244,15 +262,6 @@
       "blog": "Azure SQL Blog",
       "blogid": "azuresql",
       "author": "Jerry Nixon"
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "published": "2026-12-18T19:18:01+00:00",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogid": "ghchangelog",
-      "author": "Microsoft"
     },
     {
       "title": "Moving to post-quantum cryptography with Windows",
@@ -1639,33 +1648,6 @@
       "blog": "Azure SDK Blog",
       "blogid": "azuresdk",
       "author": "Sandeep Sen"
-    },
-    {
-      "title": "VS Code Wrapped: GitHub Universe 2026",
-      "link": "https://code.visualstudio.com/blogs/2026/10/28/vscode-wrapped",
-      "published": "2026-10-28T00:00:00+00:00",
-      "summary": "Explore how VS Code evolved between GitHub Universe 2025 and 2026, with new ways to code, collaborate with agents, and manage work across tools and environments. Read the full article",
-      "blog": "VS Code Blog",
-      "blogid": "vscode",
-      "author": "Hailey Victory"
-    },
-    {
-      "title": "Azure DevOps Server RC (26H2) Is Now Available",
-      "link": "https://devblogs.microsoft.com/devops/azure-devops-server-rc-26h2-is-now-available/",
-      "published": "2026-10-27T20:31:59+00:00",
-      "summary": "Today we’re releasing the release candidate (RC) of the next Azure DevOps Server release. It brings new features previously available in our hosted version, along with security and quality improvements. You can download Azure DevOps Server RC (26H2) today. A direct upgrade to Azure DevOps Server RC ",
-      "blog": "Azure DevOps Blog",
-      "blogid": "devops",
-      "author": "Gloridel Morales"
-    },
-    {
-      "title": "The platform approach to becoming Frontier",
-      "link": "https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier/",
-      "published": "2026-10-27T16:01:38+00:00",
-      "summary": "Last year at Ignite, we introduced the concept of Frontier Transformation and how it is different from any technology-led pursuit, because it requires us to focus on business outcomes first. It starts with a simple idea: technology was invented to serve humanity, not the other way around. There is n",
-      "blog": "Microsoft Official Blog",
-      "blogid": "msblog",
-      "author": "Judson Althoff"
     }
   ],
   "categories": {
