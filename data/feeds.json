@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-27T12:08:16.708994+00:00",
-  "totalarticles": 183,
+  "lastupdated": "2026-12-28T12:08:47.076381+00:00",
+  "totalarticles": 179,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -64,15 +64,6 @@
       "blog": "Microsoft Security Blog",
       "blogid": "microsoftsecurity",
       "author": "Microsoft Security Research"
-    },
-    {
-      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
-      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
-      "published": "2026-12-23T01:18:07+00:00",
-      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it ",
-      "blog": "All Things Azure",
-      "blogid": "allthingsazure",
-      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1621,33 +1612,6 @@
       "blog": "C++ Blog",
       "blogid": "cppblog",
       "author": "Augustin Popa"
-    },
-    {
-      "title": "Visual Studio Code 1.144",
-      "link": "https://code.visualstudio.com/updates/v1_144",
-      "published": "2026-10-28T17:00:00+00:00",
-      "summary": "Learn what's new in Visual Studio Code 1.144 Read the full article",
-      "blog": "VS Code Blog",
-      "blogid": "vscode",
-      "author": "Visual Studio Code Team"
-    },
-    {
-      "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work",
-      "link": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
-      "published": "2026-10-28T16:51:35+00:00",
-      "summary": "If you want to compete, you need to be multi-model. And if you want to take advantage of everything that different AI models have to offer, you need a great harness. But building one that works seamlessly across multiple models and surfaces is incredibly hard. You need to solve for performance, qual",
-      "blog": "Microsoft Official Blog",
-      "blogid": "msblog",
-      "author": "Tina Schuchman CVP, Foundry and Vladimir Fedorov, CTO, GitHub"
-    },
-    {
-      "title": "Azure SDK Release (October 2026)",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-october-2026/",
-      "published": "2026-10-28T15:00:44+00:00",
-      "summary": "October's Azure SDK highlights include Azure Core authentication updates, managed identity improvements for Python and Java, and the first stable Cosmos DB libraries for Rust. The post Azure SDK Release (October 2026) appeared first on Azure SDK Blog.",
-      "blog": "Azure SDK Blog",
-      "blogid": "azuresdk",
-      "author": "Sandeep Sen"
     }
   ],
   "categories": {
