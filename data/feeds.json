@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-28T12:08:47.076381+00:00",
-  "totalarticles": 179,
+  "lastupdated": "2026-12-29T12:08:42.836790+00:00",
+  "totalarticles": 178,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on T",
+      "blog": "GitHub Blog",
+      "blogid": "github",
+      "author": "Fabian Aguilar Gomez"
     },
     {
       "title": "Secret scanning adds Anthropic and Baseten detectors",
@@ -712,15 +721,6 @@
       "blog": ".NET Aspire Blog",
       "blogid": "aspire",
       "author": "Ella Hathaway"
-    },
-    {
-      "title": "Creative coding from algoraves to quantum computing",
-      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "published": "2026-12-09T18:29:37+00:00",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogid": "github",
-      "author": "GPS"
     },
     {
       "title": "Serve open models with vLLM, .NET, and Aspire",
@@ -1603,15 +1603,6 @@
       "blog": "Azure SDK Blog",
       "blogid": "azuresdk",
       "author": "Kristen Womack"
-    },
-    {
-      "title": "What’s New in vcpkg (Oct 2026)",
-      "link": "https://devblogs.microsoft.com/cppblog/whats-new-in-vcpkg-oct-2026/",
-      "published": "2026-10-29T17:58:54+00:00",
-      "summary": "This blog post summarizes changes to the vcpkg package manager as part of the 2026-10-16 registry release and the 2026-09-26 tool release. These updates include configurable binary-cache compression, improved cache reliability and diagnostics, Boost 1.92, and other improvements and bug fixes. There ",
-      "blog": "C++ Blog",
-      "blogid": "cppblog",
-      "author": "Augustin Popa"
     }
   ],
   "categories": {
