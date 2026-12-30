@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-29T12:08:42.836790+00:00",
-  "totalarticles": 178,
+  "lastupdated": "2026-12-30T12:08:39.117026+00:00",
+  "totalarticles": 177,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+      "blog": "GitHub Blog",
+      "blogid": "github",
+      "author": "Pamela Fox"
     },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
@@ -694,15 +703,6 @@
       "blog": "Agent Framework Blog",
       "blogid": "agentframework",
       "author": "Eduard van Valkenburg"
-    },
-    {
-      "title": "GitHub availability report: November 2026",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "published": "2026-12-10T01:36:41+00:00",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogid": "github",
-      "author": "Jakub Oleksy"
     },
     {
       "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
@@ -1594,15 +1594,6 @@
       "blog": "AKS Blog",
       "blogid": "aksblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "Everything released in October 2026 for Azure Developer CLI",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-october-2026/",
-      "published": "2026-10-30T19:02:14+00:00",
-      "summary": "The October recap for the Azure Developer CLI (`azd`). Preview service deployments before making changes, deploy to Container Apps express, remove stored environment values, and use extension-defined infrastructure providers in generated pipelines. Extension APIs gain stable contracts, and provision",
-      "blog": "Azure SDK Blog",
-      "blogid": "azuresdk",
-      "author": "Kristen Womack"
     }
   ],
   "categories": {
