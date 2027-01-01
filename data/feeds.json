@@ -1,6 +1,6 @@
 {
-  "lastupdated": "2026-12-31T12:08:48.835486+00:00",
-  "totalarticles": 167,
+  "lastupdated": "2027-01-01T12:08:40.640479+00:00",
+  "totalarticles": 176,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -10,6 +10,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "published": "2026-12-31T20:00:00+00:00",
+      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogid": "microsoftsecurity",
+      "author": "David Weston"
     },
     {
       "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
@@ -255,6 +264,15 @@
       "author": "Microsoft"
     },
     {
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Naomi Moneypenny"
+    },
+    {
       "title": "Code scanning webhook for completed SARIF uploads",
       "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "published": "2026-12-21T08:46:08+00:00",
@@ -289,6 +307,15 @@
       "blog": "Windows Blog",
       "blogid": "windowsblog",
       "author": "Pavan Davuluri, Executive Vice President, Windows + Devices"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "published": "2026-12-18T17:00:25+00:00",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Arun Ulag"
     },
     {
       "title": "Accelerating the transition to stronger cryptography",
@@ -408,6 +435,15 @@
       "author": "Luis Quintanilla"
     },
     {
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Alistair Speirs"
+    },
+    {
       "title": "MSVC Build Tools Preview updates – December 2026",
       "link": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-december-2026/",
       "published": "2026-12-16T23:15:52+00:00",
@@ -424,6 +460,15 @@
       "blog": "Windows Blog",
       "blogid": "windowsblog",
       "author": "Stephen Lines"
+    },
+    {
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "published": "2026-12-16T21:00:00+00:00",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can verify: How Microsoft and Intel® build trust",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Pang Ngernsupaluck"
     },
     {
       "title": "Ignite 2026 recap: building AI agents that work with your team",
@@ -460,15 +505,6 @@
       "blog": "Windows Blog",
       "blogid": "windowsblog",
       "author": "Giorgio Sardo"
-    },
-    {
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-      "published": "2026-12-15T19:15:00+00:00",
-      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadershi",
-      "blog": "Microsoft Security Blog",
-      "blogid": "microsoftsecurity",
-      "author": "Ran Rosin"
     },
     {
       "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
@@ -550,6 +586,15 @@
       "blog": ".NET Aspire Blog",
       "blogid": "aspire",
       "author": "David Pine"
+    },
+    {
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "published": "2026-12-14T17:00:00+00:00",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Mike Hulme"
     },
     {
       "title": "More control for developers over focus, media, and performance in complex web apps",
@@ -685,6 +730,15 @@
       "blog": ".NET Blog",
       "blogid": "dotnet",
       "author": "Luis Quintanilla"
+    },
+    {
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "published": "2026-12-09T18:00:00+00:00",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azur",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Maneesh Sah"
     },
     {
       "title": "Visual Studio Code 1.150",
@@ -838,6 +892,15 @@
       "blog": "VS Code Blog",
       "blogid": "vscode",
       "author": "Visual Studio Code Team"
+    },
+    {
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "published": "2026-12-02T17:00:00+00:00",
+      "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Douglas Phillips"
     },
     {
       "title": "Customize Visual Studio with our latest settings updates!",
@@ -1263,6 +1326,33 @@
       "author": "Microsoft Corporate Blogs"
     },
     {
+      "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+      "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog.",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Mike Hulme"
+    },
+    {
+      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+      "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’r",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Jeremy Winter"
+    },
+    {
+      "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+      "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+      "published": "2026-11-17T18:35:00+00:00",
+      "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself. The post Microsoft Ignite",
+      "blog": "Microsoft Azure Blog",
+      "blogid": "azureblog",
+      "author": "Arun Ulag"
+    },
+    {
       "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
       "link": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
       "published": "2026-11-17T18:33:17+00:00",
@@ -1495,15 +1585,6 @@
       "blog": "Azure SDK Blog",
       "blogid": "azuresdk",
       "author": "Yun Jung Choi"
-    },
-    {
-      "title": "What's new in AKS Automatic: migration, SLAs, and more",
-      "link": "https://blog.aks.azure.com/2026/11/02/automatic-enhancements",
-      "published": "2026-11-02T00:00:00+00:00",
-      "summary": "Explore the latest AKS Automatic improvements: preview migration, a managed system components SLA, native Terraform support, and flexible workload guardrails.",
-      "blog": "AKS Blog",
-      "blogid": "aksblog",
-      "author": "Microsoft"
     }
   ],
   "categories": {
